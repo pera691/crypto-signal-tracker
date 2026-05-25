@@ -1,0 +1,14 @@
+.env
+*.log
+history.json
+cache.json
+alert_state.json
+positions.json
+tracker_output.log
+snapshot.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
